@@ -1,0 +1,14 @@
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.AssemblyInfoInputs.cache
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.AssemblyInfo.cs
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.csproj.CoreCompileInputs.cache
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\bin\Debug\net8.0\AppAI.exe
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\bin\Debug\net8.0\AppAI.deps.json
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\bin\Debug\net8.0\AppAI.runtimeconfig.json
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\bin\Debug\net8.0\AppAI.dll
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\bin\Debug\net8.0\AppAI.pdb
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.dll
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\refint\AppAI.dll
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.pdb
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\AppAI.genruntimeconfig.cache
+C:\Users\Axel\Desktop\studieinfo_23-25\2025-2027_FullstackNET\2._Programmering_med_C#_och_.NET\2025-10-19_AppAI\AppAI\obj\Debug\net8.0\ref\AppAI.dll
